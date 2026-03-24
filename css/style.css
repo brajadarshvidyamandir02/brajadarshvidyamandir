@@ -1,4 +1,4 @@
-/* 
+﻿/* 
   School Website Design System
   Color Palette: Professional Blue and White
 */
@@ -436,6 +436,16 @@ html {
     transform: scale(1.03);
 }
 
+.impact-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    display: block;
+    margin: 0 auto;
+}
+
 .principal-card {
     display: flex;
     align-items: flex-start;
@@ -802,5 +812,10 @@ html {
     .hero-btns {
         flex-direction: column;
         align-items: center;
+    }
+
+    .impact-img {
+        max-width: 100%;
+        margin-top: 2rem;
     }
 }
