@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Download the Braj Adarsh Vidya Mandir Student Admission Form. Print, fill, and submit physically to join our school community.">
+    <title>Admission Form | Braj Adarsh Vidya Mandir</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- PDF Generation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.jpg" alt="Braj Adarsh Vidya Mandir Logo" class="school-logo">
+                <span class="logo-text">Braj Adarsh Vidya Mandir</span>
+            </a>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="location.html">Location</a></li>
+                <li><a href="apply.html" class="active">Apply Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="height: 30vh; min-height: 250px;">
+        <div class="hero-image-container">
+            <img src="images/enhanced 1.png" alt="Admission Form">
+        </div>
+        <div class="container hero-content">
+            <h1>Admission Process</h1>
+            <p>Download, print, and submit your application physically at our school office.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="download-cta text-center animate-up">
+                <p class="mb-2">To apply for admission, please download the form below, print it, and visit our school
+                    campus with the necessary documents.</p>
+                <button id="downloadBtn" class="btn btn-primary btn-large">
+                    <i class="fas fa-file-pdf"></i> <span id="btnText">Download Admission Form (PDF)</span>
+                </button>
+            </div>
+
+            <div class="preview-wrapper animate-up" style="margin-top: 3rem;">
+                <div id="formPreview" class="paper-preview">
+                    <!-- Form Header -->
+                    <div class="paper-header">
+                        <img src="images/logo.jpg" alt="Logo" class="paper-logo">
+                        <div class="paper-school-info">
+                            <h1 class="paper-school-name">BRAJ ADARSH VIDYA MANDIR</h1>
+                            <p class="paper-school-address">Bathain Khurd Mathura, Uttar Pradesh, India | Pin: 281403
+                            </p>
+                            <p class="paper-school-contact">Phone: +91 94562 19983 | Email:
+                                brajadarshvidyamandir@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="paper-title-box">
+                        <h2 class="paper-title">STUDENT ADMISSION FORM</h2>
+                    </div>
+
+                    <div class="paper-meta-row">
+                        <div>Admission No: <span class="inline-line"></span></div>
+                        <div>Date: <span class="inline-line"></span></div>
+                    </div>
+
+                    <!-- Form Content -->
+                    <div class="paper-content">
+                        <div class="paper-field">
+                            <label>Student Name:</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="paper-field">
+                            <label>Father's Name:</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="paper-field">
+                            <label>Mother's Name:</label>
+                            <span class="form-line"></span>
+                        </div>
+
+                        <div class="paper-grid">
+                            <div class="paper-field">
+                                <label>Phone Number:</label>
+                                <span class="inline-line"></span>
+                            </div>
+                            <div class="paper-field">
+                                <label>Date of Birth:</label>
+                                <span class="inline-line"></span>
+                            </div>
+                        </div>
+
+                        <div class="paper-field">
+                            <label>Gender:</label>
+                            <span class="paper-check-group">
+                                <span class="paper-check">☐ Male</span>
+                                <span class="paper-check">☐ Female</span>
+                                <span class="paper-check">☐ Other</span>
+                            </span>
+                        </div>
+
+                        <div class="paper-field">
+                            <label>Class Applying For:</label>
+                            <span class="form-line"></span>
+                        </div>
+
+                        <div class="paper-field">
+                            <label>Home Address:</label>
+                            <span class="form-line"></span>
+                        </div>
+
+                        <div class="paper-field">
+                            <label>Previous School Name:</label>
+                            <span class="form-line"></span>
+                        </div>
+                    </div>
+
+                    <!-- Signature Section -->
+                    <div class="paper-signatures">
+                        <div class="sig-box" style="margin: 0 auto;">
+                            <div class="sig-line"></div>
+                            <p>Parent/Guardian Signature</p>
+                        </div>
+                    </div>
+
+                    <!-- Office Use Section -->
+                    <div class="paper-office-use">
+                        <h3>FOR OFFICE USE ONLY</h3>
+                        <div class="office-grid">
+                            <div class="office-col">
+                                <p>Approved By: <span class="inline-line"></span></p>
+                                <p style="margin-top: 2rem;">Principal Signature: <span class="inline-line"></span></p>
+                            </div>
+                            <div class="office-stamp">
+                                <span>SCHOOL STAMP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Braj Adarsh Vidya Mandir</h3>
+                <p>Providing world-class education with a focus on holistic development and character building.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="location.html">Location</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="apply.html">Apply Now</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" id="contact-info">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-user-tie"></i> Principal / Director: Sanjay Beniwal</p>
+                <p><i class="fas fa-phone"></i> Phone: +91 94562 19983</p>
+                <p><i class="fas fa-map-pin"></i> Pin Code: 281403</p>
+                <p><i class="fas fa-envelope"></i> Email: <a
+                        href="mailto:brajadarshvidyamandir@gmail.com">brajadarshvidyamandir@gmail.com</a></p>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <div style="display: flex; gap: 1rem; font-size: 1.2rem;">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Braj Adarsh Vidya Mandir. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
