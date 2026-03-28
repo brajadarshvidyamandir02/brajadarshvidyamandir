@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
 
                 const imgData = canvas.toDataURL('image/png');
-                
+
                 // Initialize jsPDF (A4 size, portrait)
                 const { jsPDF } = window.jspdf;
                 const pdf = new jsPDF({
@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Contact Form Submission (Legacy/Existing)
     const contactForm = document.getElementById('contactForm');
     if (contactForm) {
-        contactForm.addEventListener('submit', function() {
+        contactForm.addEventListener('submit', function () {
             const timeField = document.getElementById('submissionTime');
             if (timeField) {
                 const now = new Date();
@@ -104,9 +104,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Scroll Reveal Animation for Event Cards
-    const revealElements = document.querySelectorAll('.event-card');
-    
+    // Scroll Reveal Animation (Observe both Event Cards and the About Collage)
+    const revealElements = document.querySelectorAll('.event-card, .reveal-zoom');
+
     if (revealElements.length > 0) {
         const revealOnScroll = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
@@ -126,3 +126,22 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 });
+
+// Lightbox Functionality
+function openLightbox(src) {
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    if (lightbox && lightboxImg) {
+        lightboxImg.src = src;
+        lightbox.style.display = 'flex';
+        document.body.style.overflow = 'hidden'; // Prevent scrolling
+    }
+}
+
+function closeLightbox() {
+    const lightbox = document.getElementById('lightbox');
+    if (lightbox) {
+        lightbox.style.display = 'none';
+        document.body.style.overflow = 'auto'; // Restore scrolling
+    }
+}

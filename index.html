@@ -38,41 +38,39 @@
         </div>
         <div class="container hero-content">
             <!-- <h1>Igniting Minds, Shaping Futures</h1> -->
-            <p>A nurturing environment for our 250 students to grow, learn, and excel in every aspect of life.</p>
-            <div class="hero-btns">
-                <a href="about.html" class="btn btn-secondary">Learn More</a>
-                <a href="apply.html" class="btn btn-primary">Apply Now</a>
-            </div>
+
         </div>
     </header>
 
-    <section class="section events-section" id="events">
+    <section class="section" id="events" style="background-color: var(--light-bg);">
         <div class="container">
             <h2 class="text-center">Our Events</h2>
-            <p class="text-center mb-2" style="max-width: 800px; margin: 0 auto 3rem; color: var(--gray);">Our school regularly organizes cultural and educational events to encourage student participation and holistic development.</p>
-            <div class="events-grid">
-                <div class="event-card hidden">
-                    <div class="event-image-wrapper">
-                        <img src="images/p1.jpg" alt="Annual Function 2026">
-                    </div>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 3rem; color: var(--gray);">Our school
+                regularly organizes cultural and educational events to encourage student participation and holistic
+                development.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-zoom" onclick="openLightbox('images/p1.jpg')">
+                    <img src="images/p1.jpg" alt="Annual Function 2026" class="events-img"
+                        onError="this.src='images/logo.jpg'">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
                 </div>
-                <div class="event-card hidden">
-                    <div class="event-image-wrapper">
-                        <img src="images/p2.png" alt="Welcome Ceremony">
-                    </div>
+                <div class="gallery-item reveal-zoom" onclick="openLightbox('images/p2.png')">
+                    <img src="images/p2.png" alt="Welcome Ceremony" class="events-img"
+                        onError="this.src='images/logo.jpg'">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="section activities-section" id="activities" style="padding-top: 0;">
+    <section class="section" id="activities" style="padding-top: 0;">
         <div class="container">
             <h2 class="text-center">Our Activities</h2>
-            <div class="events-grid">
-                <div class="event-card hidden">
-                    <div class="event-image-wrapper">
-                        <img src="images/p3.png" alt="Seva Dal Activity">
-                    </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-zoom" onclick="openLightbox('images/p3.png')">
+                    <img src="images/p3.png" alt="Seva Dal Activity" class="activities-img"
+                        onError="this.src='images/logo.jpg'">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
                 </div>
             </div>
         </div>
@@ -163,6 +161,86 @@
         </div>
     </section>
 
+    <!-- Gallery Section -->
+    <section id="gallery" class="section" style="background-color: var(--light-bg); border-top: 1px solid #eee;">
+        <div class="container">
+            <h2 class="section-title text-center">Our Gallery</h2>
+
+            <div class="gallery-category">
+                <h3 class="gallery-subtitle" style="margin-bottom: 1.5rem; color: var(--primary-color);"><i
+                        class="fas fa-heart" style="color: var(--secondary-color); margin-right: 10px;"></i> Happy
+                    Moments</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/gallery-happy-1.jpg')">
+                        <img src="images/gallery-happy-1.jpg" alt="Happy Moment 1" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/gallery-happy-2.jpg')">
+                        <img src="images/gallery-happy-2.jpg" alt="Happy Moment 2" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/gallery-happy-3.jpg')">
+                        <img src="images/gallery-happy-3.jpg" alt="Happy Moment 3" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/gallery-happy-4.jpg')">
+                        <img src="images/gallery-happy-4.jpg" alt="Happy Moment 4" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/gallery-happy-5.jpg')">
+                        <img src="images/gallery-happy-5.jpg" alt="Happy Moment 5" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-category" style="margin-top: 3rem;">
+                <h3 class="gallery-subtitle" style="margin-bottom: 1.5rem; color: var(--primary-color);"><i
+                        class="fas fa-bus" style="color: var(--secondary-color); margin-right: 10px;"></i> Trip</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/gallery-trip-1.jpg')">
+                        <img src="images/gallery-trip-1.jpg" alt="School Trip 1" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/gallery-trip-2.jpg')">
+                        <img src="images/gallery-trip-2.jpg" alt="School Trip 2" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-category" style="margin-top: 3rem;">
+                <h3 class="gallery-subtitle" style="margin-bottom: 1.5rem; color: var(--primary-color);"><i
+                        class="fas fa-camera" style="color: var(--secondary-color); margin-right: 10px;"></i> School
+                    Memories</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/our 8.jpeg')">
+                        <img src="images/our 8.jpeg" alt="School Life 1" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/our 9.jpeg')">
+                        <img src="images/our 9.jpeg" alt="School Life 2" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-item reveal-zoom" onclick="openLightbox('images/our 10.jpeg')">
+                        <img src="images/our 10.jpeg" alt="School Life 3" loading="lazy"
+                            onError="this.src='images/logo.jpg'">
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <footer>
         <div class="container footer-grid">
             <div class="footer-col">
@@ -181,10 +259,11 @@
             </div>
             <div class="footer-col">
                 <h3>Contact Info</h3>
-                <p><i class="fas fa-user-tie"></i> Principal / Director: Sanjay Beniwal</p>
+                <p><i class="fas fa-user-tie"></i> Principal / Director: Sanjay Singh Beniwal</p>
                 <p><i class="fas fa-phone"></i> Phone: +91 94562 19983</p>
                 <p><i class="fas fa-map-pin"></i> Pin Code: 281403</p>
-                <p><i class="fas fa-envelope"></i> Email: <a href="mailto:brajadarshvidyamandir@gmail.com">brajadarshvidyamandir@gmail.com</a></p>
+                <p><i class="fas fa-envelope"></i> Email: <a
+                        href="mailto:brajadarshvidyamandir@gmail.com">brajadarshvidyamandir@gmail.com</a></p>
 
             </div>
             <div class="footer-col">
@@ -201,6 +280,12 @@
             <p>&copy; 2026 Braj Adarsh Vidya Mandir. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
 
     <script src="js/script.js"></script>
 </body>
